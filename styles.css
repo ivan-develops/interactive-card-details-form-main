@@ -18,6 +18,8 @@ body {
     font-family: "Space Grotesk", sans-serif;
     font-weight: 500;
     color: var(--Purple-950);
+    text-transform: uppercase;
+    letter-spacing: 2px;
 }
 .main {
     padding: 1rem;
@@ -28,6 +30,7 @@ body {
 
 img {
     max-height: 100%;
+    filter: drop-shadow(4px 5px 20px #00000042);
 }
 .cards-container {
     color: var(--White);
@@ -36,7 +39,7 @@ img {
     height: 156px;
     position: relative;
     top: 7rem;
-    z-index: 2; 
+    z-index: 2;
 }
 .cardBack {
     position: relative;
@@ -56,6 +59,7 @@ img {
     position: absolute;
     top: 1rem;
     left: 1rem;
+    box-shadow: none; 
 }
 .numberCard  {
     position: absolute;
@@ -72,8 +76,6 @@ img {
     bottom:1rem;
     left: 1rem;
     font-size: 0.7rem;
-    text-transform: uppercase;
-    letter-spacing: 1px; 
 }
 .expCard {
     position: absolute;
@@ -88,3 +90,69 @@ img {
     font-size: 0.8rem; 
 }
 
+/** Form */
+
+.field {
+    display: grid;
+    gap: 0.4rem;
+}
+.form {
+    display: grid;
+    gap: 1.2rem;
+}
+
+input[type="text"] {
+    padding: 0.6rem;
+    border-radius: 0.5rem;
+    border: 1px solid var(--Gray-200);
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 1rem;
+    color: var(--Purple-950);
+    width: 100%;
+    
+
+    &::placeholder {
+        font-family: "Space Grotesk", sans-serif;
+        color: var(--Gray-200);
+    }
+}
+.label {
+    font-size: 0.7rem; 
+}
+.row-fields {
+    display: flex;
+
+    .field {
+        flex-grow: 1;
+        align-self: flex-start;
+    }
+}
+.row-inputs {
+    input {
+        width: 4rem;
+    }
+}
+.err {
+    display: none;
+    font-size: 0.8rem;
+    color: var(--Red-400-input-errors);
+}
+.btnSubmit {
+    width: 100%;
+    background: var(--Purple-950);
+    color: var(--White);
+    font-family: inherit;
+    letter-spacing: inherit;
+    font-size: 1.1rem;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    border: none; 
+
+    &:hover {
+        background: var(--Linear-gradient-active-input-border);
+    }
+}
+.successModal {
+    display: none; 
+}
