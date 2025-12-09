@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500&display=swap');
+
+:root {
+    --Linear-gradient-active-input-border: linear-gradient(hsl(249, 99%, 64%) , hsl(278, 94%, 30%));
+    --Red-400-input-errors: hsl(0, 100%, 66%);
+    --White: hsl(0, 100%, 100%);
+    --Gray-200: hsl(270, 3%, 87%);
+    --Gray-400: hsl(212, 12%, 71%);
+    --Purple-950: hsl(278, 68%, 11%);
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 500;
+    color: var(--Purple-950);
+}
+.main {
+    padding: 1rem;
+    background-image: url(images/bg-main-mobile.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+img {
+    max-height: 100%;
+}
+.cards-container {
+    color: var(--White);
+}
+.cardFront {
+    height: 156px;
+    position: relative;
+    top: 7rem;
+    z-index: 2; 
+}
+.cardBack {
+    position: relative;
+    height: 156px;
+    top: -8.28rem;   
+}
+.wrap-cardFront {
+    display: flex;
+    justify-content: start;
+}
+.wrap-cardBack {
+    display: flex;
+    justify-content: end;
+}
+.logoCard {
+    width: 3rem;
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+}
+.numberCard  {
+    position: absolute;
+    top:5.5rem;
+    left: 1rem;
+    letter-spacing: 3.5px; 
+}
+.rowCard {
+    position: absolute;
+    top:5rem; 
+}
+.nameCard {
+    position: absolute;
+    bottom:1rem;
+    left: 1rem;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 1px; 
+}
+.expCard {
+    position: absolute;
+    bottom: 1rem;
+    left: 14rem;
+    font-size: 0.8rem; 
+}
+.cardCvc {
+    position: absolute;
+    top: 4.25rem;  
+    right: 2rem; 
+    font-size: 0.8rem; 
+}
+
